@@ -1,12 +1,12 @@
 {
-  "versionCode": 10047,
-  "versao": "1.0.47",
-  "rotulo": "1.2.15",
-  "sha256": "9bcee833f98679db673aaedfab37623bc11356dffc7785ea00afc2091fc8db3b",
-  "tamanho": 182570805,
-  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.47/MIDNIGHTV-Setup-1.0.47-x64.exe",
-  "notas": "Novo contorno animado no seletor e botões em roxo. Títulos longos não são mais cortados. Imagem de estádio quando o jogo não tem foto. Carregamento mais discreto ao abrir um episódio.",
+  "versionCode": 10048,
+  "versao": "1.0.48",
+  "rotulo": "1.2.16",
+  "sha256": "a41ed9a8d81d6fcfb772be066468167db5f1554c3bca4cc34ebc8c413e924ee2",
+  "tamanho": 182791776,
+  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.48/MIDNIGHTV-Setup-1.0.48-x64.exe",
+  "notas": "Destaques novos e do mesmo tamanho, escudos das seleções, logos dos canais padronizados e Continuar assistindo volta no minuto certo.",
   "obrigatoria": true,
-  "versaoMinima": 10047,
-  "publicado_em": "2026-12-07T19:08:33.394Z"
+  "versaoMinima": 10048,
+  "publicado_em": "2026-12-07T20:43:56.413Z"
 }
