@@ -1,0 +1,12 @@
+{
+  "versionCode": 10046,
+  "versao": "1.0.46",
+  "rotulo": "1.2.14",
+  "sha256": "025c1c9b5c22fc5552300219b7ce800b056d9d5f9714a5df9f4f23f266a9fdda",
+  "tamanho": 182417215,
+  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.46/MIDNIGHTV-Setup-1.0.46-x64.exe",
+  "notas": "Animações do PC na TV, áudio estragado não trava mais o vídeo no PC e atualizações por um novo endereço.",
+  "obrigatoria": true,
+  "versaoMinima": 10046,
+  "publicado_em": "2026-12-07T15:37:23.993Z"
+}
