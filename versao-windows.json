@@ -1,12 +1,12 @@
 {
-  "versionCode": 10049,
-  "versao": "1.0.49",
-  "rotulo": "1.2.17",
-  "sha256": "cd7e0ed3a56e3f7333dbf64ea1ae6ceda2076cb61dde28afec9b36de2de767a1",
-  "tamanho": 182804935,
-  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.49/MIDNIGHTV-Setup-1.0.49-x64.exe",
-  "notas": "Destaques giram em anel sem fim. Listas com a seleção fixa na esquerda e os próximos em leque (no PC, só nos canais). Canais em 4K (FHDR) agrupados. Pop-up de canais com um só fundo branco. Destaques só com títulos disponíveis.",
+  "versionCode": 10050,
+  "versao": "1.0.50",
+  "rotulo": "1.2.18",
+  "sha256": "7aab2f52043615720bdc6ade5da065bb3290e248677ee9f8af0405aab21091c7",
+  "tamanho": 182803796,
+  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.50/MIDNIGHTV-Setup-1.0.50-x64.exe",
+  "notas": "Próximo episódio só começa quando o atual termina, e o progresso é salvo sem aparecer na tela.",
   "obrigatoria": true,
-  "versaoMinima": 10049,
-  "publicado_em": "2026-12-07T22:06:41.320Z"
+  "versaoMinima": 10050,
+  "publicado_em": "2026-12-07T22:41:31.687Z"
 }
