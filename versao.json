@@ -1,12 +1,12 @@
 {
-  "versionCode": 80,
-  "versao": "1.0.45",
-  "rotulo": "1.2.15",
-  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-80/midnightv-80.apk",
-  "sha256": "205f9b9a1cd2f927006476dbf13aa0da7a45541273e9e527c32f39fcfa513a96",
-  "tamanho": 20932473,
-  "notas": "Novo contorno animado no seletor e botões em roxo. Títulos longos não são mais cortados. Imagem de estádio quando o jogo não tem foto. Carregamento mais discreto ao abrir um episódio.",
+  "versionCode": 81,
+  "versao": "1.0.46",
+  "rotulo": "1.2.16",
+  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-81/midnightv-81.apk",
+  "sha256": "0d075adbf2496b095b335a38d4799e631d314915d3746848c7ae92c05fe73660",
+  "tamanho": 20940953,
+  "notas": "Destaques novos e do mesmo tamanho, escudos das seleções, logos dos canais padronizados e Continuar assistindo volta no minuto certo.",
   "obrigatoria": true,
-  "versaoMinima": 80,
-  "publicado_em": "2026-12-07T19:08:14.267Z"
+  "versaoMinima": 81,
+  "publicado_em": "2026-12-07T20:43:41.282Z"
 }
