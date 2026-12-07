@@ -1,12 +1,12 @@
 {
-  "versionCode": 82,
-  "versao": "1.0.47",
-  "rotulo": "1.2.17",
-  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-82/midnightv-82.apk",
-  "sha256": "9023fe243d40daa89a732b762ff79ef4419f3a39174655f272f8dc2e16ee680b",
-  "tamanho": 20944233,
-  "notas": "Destaques giram em anel sem fim. Listas com a seleção fixa na esquerda e os próximos em leque (no PC, só nos canais). Canais em 4K (FHDR) agrupados. Pop-up de canais com um só fundo branco. Destaques só com títulos disponíveis.",
+  "versionCode": 83,
+  "versao": "1.0.48",
+  "rotulo": "1.2.18",
+  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-83/midnightv-83.apk",
+  "sha256": "d0a7c26e356f37279eef641e8270a9983de506f2f4cd2f1985a2626ce51802c3",
+  "tamanho": 20940625,
+  "notas": "Próximo episódio só começa quando o atual termina, e o progresso é salvo sem aparecer na tela.",
   "obrigatoria": true,
-  "versaoMinima": 82,
-  "publicado_em": "2026-12-07T22:06:25.950Z"
+  "versaoMinima": 83,
+  "publicado_em": "2026-12-07T22:41:02.649Z"
 }
