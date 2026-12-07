@@ -1,0 +1,12 @@
+{
+  "versionCode": 79,
+  "versao": "1.0.44",
+  "rotulo": "1.2.14",
+  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-79/midnightv-79.apk",
+  "sha256": "b9554163cfd1dd5a31eca76151a6d3cd9b93f5e8ee1c70d982801c9a4ecf6393",
+  "tamanho": 20930105,
+  "notas": "Animações do PC na TV, áudio estragado não trava mais o vídeo no PC e atualizações por um novo endereço.",
+  "obrigatoria": true,
+  "versaoMinima": 79,
+  "publicado_em": "2026-12-07T15:37:13.926Z"
+}
