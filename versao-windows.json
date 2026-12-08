@@ -1,12 +1,12 @@
 {
-  "versionCode": 10052,
-  "versao": "1.0.52",
-  "rotulo": "1.2.20",
-  "sha256": "78db7231d36599c68f43d13be4bdaa6ab332ce73948c39d39fe06499ec01c797",
-  "tamanho": 182804384,
-  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.52/MIDNIGHTV-Setup-1.0.52-x64.exe",
-  "notas": "O episódio escolhido cresce de leve ao passar o mouse ou o seletor.",
+  "versionCode": 10053,
+  "versao": "1.0.53",
+  "rotulo": "1.2.21",
+  "sha256": "23e14884eb29b1d81a2df635cb6aa394f42f92f6d1ffed5538d4ece32214ead6",
+  "tamanho": 182796516,
+  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.53/MIDNIGHTV-Setup-1.0.53-x64.exe",
+  "notas": "Uma lista completa os episódios que faltam na outra, e a conta aceita dois logins.",
   "obrigatoria": true,
-  "versaoMinima": 10052,
-  "publicado_em": "2026-12-08T12:42:08.187Z"
+  "versaoMinima": 10053,
+  "publicado_em": "2026-12-08T13:54:59.386Z"
 }
