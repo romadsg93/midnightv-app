@@ -1,12 +1,12 @@
 {
-  "versionCode": 85,
-  "versao": "1.0.50",
-  "rotulo": "1.2.20",
-  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-85/midnightv-85.apk",
-  "sha256": "2a18dcb0c5a84ae35d9670814ccc50c244677a806505788f3be1a792d5306848",
-  "tamanho": 20943825,
-  "notas": "O episódio escolhido cresce de leve ao passar o mouse ou o seletor.",
+  "versionCode": 86,
+  "versao": "1.0.51",
+  "rotulo": "1.2.21",
+  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-86/midnightv-86.apk",
+  "sha256": "6060396104d9979449d5a5eafe50694ce71e49d9f10ab7db590ca098fdae3589",
+  "tamanho": 20944757,
+  "notas": "Uma lista completa os episódios que faltam na outra, e a conta aceita dois logins.",
   "obrigatoria": true,
-  "versaoMinima": 85,
-  "publicado_em": "2026-12-08T12:41:53.803Z"
+  "versaoMinima": 86,
+  "publicado_em": "2026-12-08T13:54:37.172Z"
 }
