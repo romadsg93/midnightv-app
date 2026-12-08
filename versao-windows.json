@@ -1,12 +1,12 @@
 {
-  "versionCode": 10050,
-  "versao": "1.0.50",
-  "rotulo": "1.2.18",
-  "sha256": "7aab2f52043615720bdc6ade5da065bb3290e248677ee9f8af0405aab21091c7",
-  "tamanho": 182803796,
-  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.50/MIDNIGHTV-Setup-1.0.50-x64.exe",
-  "notas": "Próximo episódio só começa quando o atual termina, e o progresso é salvo sem aparecer na tela.",
+  "versionCode": 10051,
+  "versao": "1.0.51",
+  "rotulo": "1.2.19",
+  "sha256": "9be8a954877c956f746c313f7ab3db5f22614ab839bf578291ca4106435222bd",
+  "tamanho": 182803652,
+  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.51/MIDNIGHTV-Setup-1.0.51-x64.exe",
+  "notas": "Na TV, o filme e o episódio voltam do minuto em que você parou. Botões do player com contorno de luz e só o Play em roxo.",
   "obrigatoria": true,
-  "versaoMinima": 10050,
-  "publicado_em": "2026-12-07T22:41:31.687Z"
+  "versaoMinima": 10051,
+  "publicado_em": "2026-12-08T11:57:55.011Z"
 }
