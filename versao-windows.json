@@ -1,12 +1,12 @@
 {
-  "versionCode": 10051,
-  "versao": "1.0.51",
-  "rotulo": "1.2.19",
-  "sha256": "9be8a954877c956f746c313f7ab3db5f22614ab839bf578291ca4106435222bd",
-  "tamanho": 182803652,
-  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.51/MIDNIGHTV-Setup-1.0.51-x64.exe",
-  "notas": "Na TV, o filme e o episódio voltam do minuto em que você parou. Botões do player com contorno de luz e só o Play em roxo.",
+  "versionCode": 10052,
+  "versao": "1.0.52",
+  "rotulo": "1.2.20",
+  "sha256": "78db7231d36599c68f43d13be4bdaa6ab332ce73948c39d39fe06499ec01c797",
+  "tamanho": 182804384,
+  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.52/MIDNIGHTV-Setup-1.0.52-x64.exe",
+  "notas": "O episódio escolhido cresce de leve ao passar o mouse ou o seletor.",
   "obrigatoria": true,
-  "versaoMinima": 10051,
-  "publicado_em": "2026-12-08T11:57:55.011Z"
+  "versaoMinima": 10052,
+  "publicado_em": "2026-12-08T12:42:08.187Z"
 }
