@@ -1,12 +1,12 @@
 {
-  "versionCode": 86,
-  "versao": "1.0.51",
-  "rotulo": "1.2.21",
-  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-86/midnightv-86.apk",
-  "sha256": "6060396104d9979449d5a5eafe50694ce71e49d9f10ab7db590ca098fdae3589",
-  "tamanho": 20944757,
-  "notas": "Uma lista completa os episódios que faltam na outra, e a conta aceita dois logins.",
+  "versionCode": 87,
+  "versao": "1.0.52",
+  "rotulo": "1.2.22",
+  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-87/midnightv-87.apk",
+  "sha256": "adae3ae70e773df58f07594181e958a45d20ad2346bf39ae215831854ede9b49",
+  "tamanho": 20945613,
+  "notas": "Elite e Prime juntas: um canal só com cópias das duas listas e troca automática quando uma falha; filmes que só uma lista tem aparecem; busca sem títulos repetidos.",
   "obrigatoria": true,
-  "versaoMinima": 86,
-  "publicado_em": "2026-12-08T13:54:37.172Z"
+  "versaoMinima": 87,
+  "publicado_em": "2026-12-10T03:00:13.466Z"
 }
