@@ -1,12 +1,12 @@
 {
-  "versionCode": 10054,
-  "versao": "1.0.54",
-  "rotulo": "1.2.22",
-  "sha256": "ad87dd78f6ea5b74908b6ee3d97f0c6311b1472d70b9994fcc71d21c88e9bb31",
-  "tamanho": 182808791,
-  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.54/MIDNIGHTV-Setup-1.0.54-x64.exe",
-  "notas": "Elite e Prime juntas: um canal só com cópias das duas listas e troca automática quando uma falha; filmes que só uma lista tem aparecem; busca sem títulos repetidos.",
+  "versionCode": 10055,
+  "versao": "1.0.55",
+  "rotulo": "1.2.23",
+  "sha256": "90cc7cc8b4c962a00ebfdbface7847747ba4a3cf05c43eb7aa21d08f1dce3a34",
+  "tamanho": 182819802,
+  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.55/MIDNIGHTV-Setup-1.0.55-x64.exe",
+  "notas": "Ressincronizar lista mostra cada lista, depois canais, filmes e séries, com um check em cada. Escolha de região dos canais por estado (sigla) e cidade. Uma lista fora do ar não faz o app baixar tudo de novo a cada abertura. Filmes que respondem 'em manutenção' são pedidos de novo.",
   "obrigatoria": true,
-  "versaoMinima": 10054,
-  "publicado_em": "2026-12-10T03:00:36.443Z"
+  "versaoMinima": 10055,
+  "publicado_em": "2026-12-18T01:24:22.858Z"
 }
