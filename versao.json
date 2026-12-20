@@ -1,12 +1,12 @@
 {
-  "versionCode": 88,
-  "versao": "1.0.53",
-  "rotulo": "1.2.23",
-  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-88/midnightv-88.apk",
-  "sha256": "04bff6d553b3ccd2716742cc724f5bd163569fea3baaf0261112abe98b5d2532",
-  "tamanho": 20973049,
-  "notas": "Troca de estado e cidade dos canais na TV funciona a qualquer momento, com estados em sigla e cidades pelo nome. Ressincronizar lista mostra cada lista, depois canais, filmes e séries, com um check em cada. Menos travadas: uma lista fora do ar não faz o app baixar tudo de novo a cada abertura nem enquanto o canal toca.",
+  "versionCode": 89,
+  "versao": "1.0.54",
+  "rotulo": "1.2.24",
+  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-89/midnightv-89.apk",
+  "sha256": "d1d2974ea5a67d493816ead6c7d29a1105b7d44d29823afe623cb8c0cc0288de",
+  "tamanho": 20974956,
+  "notas": "Continuar assistindo volta a mostrar os títulos que sumiram quando a lista trocou os números. Se uma das listas estiver fora do ar, o título abre direto pela outra. Aviso claro quando o provedor atinge o limite dele.",
   "obrigatoria": true,
-  "versaoMinima": 88,
-  "publicado_em": "2026-12-18T01:24:01.666Z"
+  "versaoMinima": 89,
+  "publicado_em": "2026-12-20T13:45:03.995Z"
 }
