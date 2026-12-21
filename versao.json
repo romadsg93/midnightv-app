@@ -1,12 +1,12 @@
 {
-  "versionCode": 89,
-  "versao": "1.0.54",
-  "rotulo": "1.2.24",
-  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-89/midnightv-89.apk",
-  "sha256": "d1d2974ea5a67d493816ead6c7d29a1105b7d44d29823afe623cb8c0cc0288de",
-  "tamanho": 20974956,
-  "notas": "Continuar assistindo volta a mostrar os títulos que sumiram quando a lista trocou os números. Se uma das listas estiver fora do ar, o título abre direto pela outra. Aviso claro quando o provedor atinge o limite dele.",
+  "versionCode": 90,
+  "versao": "1.0.55",
+  "rotulo": "1.0",
+  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-90/midnightv-90.apk",
+  "sha256": "261a2cea5738187a727f8f1fdcf093bbf54bcb887da7b0dc26b869a810ae6c16",
+  "tamanho": 20974964,
+  "notas": "Versão 1.0. O app passa a se chamar 1.0; nada muda no uso.",
   "obrigatoria": true,
-  "versaoMinima": 89,
-  "publicado_em": "2026-12-20T13:45:03.995Z"
+  "versaoMinima": 90,
+  "publicado_em": "2026-12-21T16:40:14.169Z"
 }
