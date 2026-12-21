@@ -1,12 +1,12 @@
 {
-  "versionCode": 10056,
-  "versao": "1.0.56",
-  "rotulo": "1.2.24",
-  "sha256": "0ef0311b70f8bb2a3a96aea4a600ab250588176ca9f91696ca43f1afe4883d5f",
-  "tamanho": 182821056,
-  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.56/MIDNIGHTV-Setup-1.0.56-x64.exe",
-  "notas": "Continuar assistindo volta a mostrar os títulos que sumiram quando a lista trocou os números. Se uma das listas estiver fora do ar, o título abre direto pela outra. Aviso claro quando o provedor atinge o limite dele.",
+  "versionCode": 10057,
+  "versao": "1.0.57",
+  "rotulo": "1.0",
+  "sha256": "dd1ab2c3935744a83db19fcda3bce9f4b7bd4fdf8d674cb07560f160652599c8",
+  "tamanho": 182820929,
+  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.57/MIDNIGHTV-Setup-1.0.57-x64.exe",
+  "notas": "Versão 1.0. O app passa a se chamar 1.0; nada muda no uso.",
   "obrigatoria": true,
-  "versaoMinima": 10056,
-  "publicado_em": "2026-12-20T13:48:23.853Z"
+  "versaoMinima": 10057,
+  "publicado_em": "2026-12-21T16:41:20.881Z"
 }
