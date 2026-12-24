@@ -1,12 +1,12 @@
 {
-  "versionCode": 90,
-  "versao": "1.0.55",
-  "rotulo": "1.0",
-  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-90/midnightv-90.apk",
-  "sha256": "261a2cea5738187a727f8f1fdcf093bbf54bcb887da7b0dc26b869a810ae6c16",
-  "tamanho": 20974964,
-  "notas": "Versão 1.0. O app passa a se chamar 1.0; nada muda no uso.",
+  "versionCode": 91,
+  "versao": "1.0.56",
+  "rotulo": "1.0.1",
+  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-91/midnightv-91.apk",
+  "sha256": "cf8a97e1ff87ebb156e4086c5c9ce7c9f35961d6e3df99baef31eb0191136504",
+  "tamanho": 20975624,
+  "notas": "Tela de perfil com um contorno só, que segue o controle e o mouse. A tela inicial abre bem mais rápido nas TVs mais simples e sempre com as listas.",
   "obrigatoria": true,
-  "versaoMinima": 90,
-  "publicado_em": "2026-12-21T16:40:14.169Z"
+  "versaoMinima": 91,
+  "publicado_em": "2026-12-24T21:50:42.761Z"
 }
