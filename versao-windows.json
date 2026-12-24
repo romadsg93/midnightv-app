@@ -1,12 +1,12 @@
 {
-  "versionCode": 10057,
-  "versao": "1.0.57",
-  "rotulo": "1.0",
-  "sha256": "dd1ab2c3935744a83db19fcda3bce9f4b7bd4fdf8d674cb07560f160652599c8",
-  "tamanho": 182820929,
-  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.57/MIDNIGHTV-Setup-1.0.57-x64.exe",
-  "notas": "Versão 1.0. O app passa a se chamar 1.0; nada muda no uso.",
+  "versionCode": 10058,
+  "versao": "1.0.58",
+  "rotulo": "1.0.1",
+  "sha256": "f9b0f9407156355bc359d19c1eb6a84351e70c169815eda8786f08d6dac1c309",
+  "tamanho": 182827383,
+  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.58/MIDNIGHTV-Setup-1.0.58-x64.exe",
+  "notas": "Tela de perfil com um contorno só e a tela inicial abrindo mais rápido, sempre com as listas.",
   "obrigatoria": true,
-  "versaoMinima": 10057,
-  "publicado_em": "2026-12-21T16:41:20.881Z"
+  "versaoMinima": 10058,
+  "publicado_em": "2026-12-24T22:01:11.049Z"
 }
