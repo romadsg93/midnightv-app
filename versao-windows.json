@@ -1,12 +1,12 @@
 {
-  "versionCode": 10058,
-  "versao": "1.0.58",
-  "rotulo": "1.0.1",
-  "sha256": "f9b0f9407156355bc359d19c1eb6a84351e70c169815eda8786f08d6dac1c309",
-  "tamanho": 182827383,
-  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.58/MIDNIGHTV-Setup-1.0.58-x64.exe",
-  "notas": "Tela de perfil com um contorno só e a tela inicial abrindo mais rápido, sempre com as listas.",
+  "versionCode": 10059,
+  "versao": "1.0.59",
+  "rotulo": "1.0.2",
+  "sha256": "8f55212dce21041bd7e38ff4e619f8c278b7031ba3b59377b8e65c7eaa9ca375",
+  "tamanho": 182823031,
+  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.59/MIDNIGHTV-Setup-1.0.59-x64.exe",
+  "notas": "Canais, filmes e séries nos grupos certos, e a fileira Outros em Filmes com Legendados, Lutas UFC e Coletâneas.",
   "obrigatoria": true,
-  "versaoMinima": 10058,
-  "publicado_em": "2026-12-24T22:01:11.049Z"
+  "versaoMinima": 10059,
+  "publicado_em": "2026-12-26T17:53:56.446Z"
 }
