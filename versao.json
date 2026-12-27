@@ -1,12 +1,12 @@
 {
-  "versionCode": 93,
-  "versao": "1.0.58",
-  "rotulo": "1.0.3",
-  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-93/midnightv-93.apk",
-  "sha256": "791881caf2ba05f69537867c671a77cf78a4e2ada2f2346282359acb1456cc60",
-  "tamanho": 20977694,
-  "notas": "Canais começam na melhor qualidade (4K, UFHD, FHD, HD, SD). Títulos agrupados e lista de versões no Dublado. Novos destaques, Lançamentos em fileira, Recém adicionados e Hulu.",
+  "versionCode": 94,
+  "versao": "1.0.59",
+  "rotulo": "1.0.4",
+  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-94/midnightv-94.apk",
+  "sha256": "06f6ffaf2a6d53530d7d249dd3f7d7d0103a62929ea254d4a18734aa6111e6e7",
+  "tamanho": 20977710,
+  "notas": "Séries abrem pela outra lista quando uma delas está fora do ar.",
   "obrigatoria": true,
-  "versaoMinima": 93,
-  "publicado_em": "2026-12-27T01:01:32.410Z"
+  "versaoMinima": 94,
+  "publicado_em": "2026-12-27T02:09:00.305Z"
 }
