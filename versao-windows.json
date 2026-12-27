@@ -1,12 +1,12 @@
 {
-  "versionCode": 10060,
-  "versao": "1.0.60",
-  "rotulo": "1.0.3",
-  "sha256": "1cf9656aad5b69a634a6a2cfb2a293fecbbdc5a2673f99a22c28277a9f62fb21",
-  "tamanho": 182828918,
-  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.60/MIDNIGHTV-Setup-1.0.60-x64.exe",
-  "notas": "Canais começam na melhor qualidade (4K, UFHD, FHD, HD, SD). Títulos agrupados e lista de versões no Dublado. Novos destaques, Lançamentos em fileira, Recém adicionados e Hulu.",
+  "versionCode": 10061,
+  "versao": "1.0.61",
+  "rotulo": "1.0.4",
+  "sha256": "978bc8772239a678f8a51ad340d4336b58772fbb6f9e71d35f1909692b6f9e80",
+  "tamanho": 182829484,
+  "url": "https://github.com/romadsg93/midnightv-app/releases/download/windows-1.0.61/MIDNIGHTV-Setup-1.0.61-x64.exe",
+  "notas": "Séries abrem pela outra lista quando uma delas está fora do ar.",
   "obrigatoria": true,
-  "versaoMinima": 10060,
-  "publicado_em": "2026-12-27T01:01:57.875Z"
+  "versaoMinima": 10061,
+  "publicado_em": "2026-12-27T02:09:33.869Z"
 }
