@@ -1,12 +1,12 @@
 {
-  "versionCode": 92,
-  "versao": "1.0.57",
-  "rotulo": "1.0.2",
-  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-92/midnightv-92.apk",
-  "sha256": "bf05a1420031cbd2bb18a5742c086882ee952e8f3c3d4a0439ae2db6cf483ba5",
-  "tamanho": 20976920,
-  "notas": "Canais, filmes e séries nos grupos certos: afiliadas da Globo e do SBT dentro da rede, Band News e Record News em Notícias, TNT e BandSports em Esportes. Filmes ganham Música, História e a fileira Outros, com Legendados, Lutas UFC e Coletâneas.",
+  "versionCode": 93,
+  "versao": "1.0.58",
+  "rotulo": "1.0.3",
+  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-93/midnightv-93.apk",
+  "sha256": "791881caf2ba05f69537867c671a77cf78a4e2ada2f2346282359acb1456cc60",
+  "tamanho": 20977694,
+  "notas": "Canais começam na melhor qualidade (4K, UFHD, FHD, HD, SD). Títulos agrupados e lista de versões no Dublado. Novos destaques, Lançamentos em fileira, Recém adicionados e Hulu.",
   "obrigatoria": true,
-  "versaoMinima": 92,
-  "publicado_em": "2026-12-26T17:53:20.059Z"
+  "versaoMinima": 93,
+  "publicado_em": "2026-12-27T01:01:32.410Z"
 }
