@@ -1,12 +1,12 @@
 {
-  "versionCode": 94,
-  "versao": "1.0.59",
-  "rotulo": "1.0.4",
-  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-94/midnightv-94.apk",
-  "sha256": "06f6ffaf2a6d53530d7d249dd3f7d7d0103a62929ea254d4a18734aa6111e6e7",
-  "tamanho": 20977710,
-  "notas": "Séries abrem pela outra lista quando uma delas está fora do ar.",
+  "versionCode": 95,
+  "versao": "1.0.60",
+  "rotulo": "1.0.5",
+  "apk": "https://github.com/romadsg93/midnightv-app/releases/download/android-95/midnightv-95.apk",
+  "sha256": "42297b7730cb539ab46f1e89ee086a7e5e3c95c73034fc2aa7317b01c54d0d0b",
+  "tamanho": 20978738,
+  "notas": "Na TV, quando a lista recusa um vídeo por limite do provedor, o app abre a cópia da outra lista.",
   "obrigatoria": true,
-  "versaoMinima": 94,
-  "publicado_em": "2026-12-27T02:09:00.305Z"
+  "versaoMinima": 95,
+  "publicado_em": "2026-12-28T02:09:39.815Z"
 }
